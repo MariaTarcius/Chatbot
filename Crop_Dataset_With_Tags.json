@@ -1,0 +1,152 @@
+{
+    "intents":[
+        {
+            "tag":"greetings",
+            "patterns":[
+                "hi",
+                "hello",
+                "hello",
+                "can you help me to know about the farming ",
+                "are you there",
+                "good morning",
+                "good evening",
+                "hey.. can you please help me to farming"
+            ],
+            "responses":[
+                "Hello! How can I assist you today?",
+                "Hi there! Need help with farming tips?",
+                "I am eagrly waiting for hlp you in farming",
+                "I am happy to help you in farming"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "See you",
+                "Goodbye",
+                "Talk to you later"
+            ],
+            "responses": [
+                "Goodbye! Happy farming!",
+                "See you later!"
+            ]
+        },
+        {
+            "tag":"thanks",
+            "patterns":[
+                "thank you",
+                "thankyou",
+                "thank you for help me in the farming",
+                "thanks"
+            ],
+            "responses":[
+                "Its my pleasure",
+                "I am egarly waiting for help you another farming",
+                "I was so happy to help you in the farming"
+
+            ]
+        },
+        {
+            "tag": "negative",
+            "patterns": [
+                "I don't know",
+                "No",
+                "Not sure"
+            ],
+            "responses": [
+                "I'm sorry, I couldn't find that information.",
+                "Please try rephrasing your question."
+            ]
+        },
+        {
+            "tag":"agriculture details",
+            "patterns":[
+                "which state is num.1 in agriculture in india..?",
+                "no.1 agriculture state in india...?",
+                "what are the schemes or list out schemes are available for agriculture in india...?",
+                "what are the major crops or list out the major crops sow or harvest  in india..?",
+                "who is father of agriculture in india"
+            ],
+            "responses":[
+                "Uttar Pradesh is the top agricultural state in India, producing a wide variety of food grains. Other leading agricultural states include Punjab, Madhya Pradesh, and Rajasthan. ",
+                "Uttar Pradesh is the top agricultural state in India, producing a wide variety of food grains. Other leading agricultural states include Punjab, Madhya Pradesh, and Rajasthan. ",
+                "In the 2022 Union budget of India, there are 740 central sector (CS) schemes. and 65 (+/-7) centrally sponsored schemes (CSS).and here some major schemes ,Pradhan Mantri Kisan SumanNidhi - Under the scheme, financial benefit of Rs. 6000/- per year is transferred in three equal four-monthly installments into the bank accounts of farmers.,Pradhan Mndhiri KisanMandaan Yojana - The applicants between the age group of 18 to 40 years will have to contribute between Rs. 55 to Rs. 200 per month till they attain the age of 60,Modified Intrest Subvention schemes - The Interest Subvention Scheme (ISS) provides concessional short term agri-loans to the farmers practicing crop husbandry and other allied activities like animal husbandry, dairying and fisheries. ISS is available to farmers availing short term crop loans up to.",
+                "Major crops grown in India are rice, wheat, millets, pulses, tea, coffee, sugarcane, oil seeds, cotton and jute",
+                "M.S. Swaminathan is known as the 'Father of India's Green Revolution'. He was a geneticist, plant breeder, and administrator who worked to improve food security in India. "
+
+
+            ]
+        },
+        {
+            "tag": "rice",
+            "patterns": [
+                "Tell me about Rice",
+                "How to grow Rice or method for rice growing?",
+                "What is the water requirement and water irrigation mathod for Rice or of rice?",
+                "What soil and pH level is best for Rice or of rice?"
+                
+            ],
+            "responses": [
+                "Rice is a staple food for more than half of the world's population, especially in Asia, including India. It is a cereal grain that belongs to the grass family and is scientifically known as Oryza sativa.It is primarily grown in states like West Bengal, Punjab, Uttar Pradesh, and Andhra Pradesh.The duration of a rice crop depends on the variety, sowing time, and growing conditions. It typically takes 105–150 days from sowing to harvest",
+                "The crop requires a warm and humid climate, with temperatures between 20°C to 40°C being ideal for growth. Farmers often use traditional methods, but modern techniques like System of Rice Intensification (SRI) are gaining popularity.",
+                "Rice is a water-intensive crop, requiring about 1,000 to 2,500 mm of water per growing season, depending on the variety and cultivation method.rice is often grown in flooded fields, as standing water helps control weeds and provides a stable environment for the crop.traditional flood irrigation is the most common method used for rice cultivation, where fields are flooded with water to a depth of 5-10 cm",
+                "alluvial soils found in river basins like the Ganges and Brahmaputra are highly suitable for rice cultivation.with an ideal pH range of 5.5 to 7.0 for optimal growth.The duration of a rice crop depends on the variety, sowing time, and growing conditions. It typically takes 105–150 days from sowing to harvest"
+            ]
+        },
+        {
+            "tag": "carrot",
+            "patterns": [
+                "Tell me about carrot",
+                "How to grow carrot?",
+                "What is the water requirement and irrigation method for carrot or of carrot?",
+                "What soil and pH level and time duration is best for carrot or of carrot?"
+                
+            ],
+            "responses":[
+                "Carrot (Daucus carota) is a root vegetable widely cultivated in India for its nutritional value and versatility in culinary uses.carrots are grown in states like Karnataka, Punjab, Haryana, and Uttar Pradesh. Carrots will be ready for harvest in about 90-100 days depending upon variety",
+                "Carrot cultivation in India begins with preparing well-drained, loose soil to allow proper root development. Seeds are sown directly in raised beds or flat fields",
+                "irrigation is typically done every 7-10 days, depending on soil type and weather conditions. Drip irrigation is highly recommended for carrots, as it ensures efficient water use and prevents waterlogging. During the initial stages, frequent light watering is essential for seed germination and early growth.drip irrigation is the most efficient method for carrot cultivation, as it provides consistent moisture while conserving water",
+                "soils with good organic matter content and a loose texture are ideal for carrot cultivation. Heavy clay soils are not suitable, as they can cause misshapen roots and poor growth. The soil should be deep and fertile, with a pH range of 6.0 to 7.0. Carrots will be ready for harvest in about 90-100 days depending upon variety"
+            ]
+
+        },
+        {
+            "tag":"Tomato",
+            "patterns":[
+                "Tell me about Tomato",
+                "How to grow Tomato?",
+                "What is the water requirement and irrigation method for Tomato or of tomato?",
+                "What soil and pH level and time duration is best for Tomato  or of tomato?"
+
+            ],
+            "responses":[
+                "The tomato, Solanum lycopersicum, is a plant whose fruit is an edible berry that is eaten as a vegetable.they are often planted in March and April and harvested in late summer.By 70 days after transplantation, the plants begin to yield.Madhya Pradesh is the largest tomato-producing state in India",
+                "Tomatoes can be grown from seeds or purchased as transplants from a local nursery. If starting from seeds, sow them indoors 6-8 weeks before the last coldest date. Ensure they receive adequate sunlight, warmth, and moisture to promote germination.",
+                "Tomatoes require 400–600 mm of water over 90–120 days after transplanting.The most efficient and effective method for watering tomato plants is drip irrigation, which delivers water directly to the root zone",
+                "Tomatoes like well-draining, nitrogen-rich soil. This means extra compost, blood-meal or crushed eggshells will make them happy.Tomatoes require a soil pH in the range of 6.2 to 6.8."
+            ]
+        },
+        {
+            "tag":"potato",
+            "patterns":[
+                "Tell me about potato",
+                "How to grow potato?",
+                "What is the water requirement and irrigation method for potato?",
+                "What soil and pH level and time duration is best for potato?"
+
+            ],
+            "responses":[
+                "In India, potato is cultivated in almost all states and under very diverse agro climate conditions. About 85 per cent of potatoes are cultivated in Indo-gangetic plains of North India. The states of Uttar Pradesh, West Bengal, Punjab, Bihar and Gujarat ",
+                "Potatoes are mainly propagated by vegetative methods (cloning). Potato tubers have nodes or eyes from which the new growth begins. The new stems growing from each eye are called sprouts which giver rise to the new plant. Vegetative seed can be either a whole tuber or a cut tuber.",
+                "The irrigation systems most commonly used in potato cultivation are drip irrigation (labor intensive), sprinkler systems, overhead rain guns and boom irrigation. According to FAO, for high yields, the crop water requirements (ETm) for a 120 to 150 day crop are 500 to 700 mm, depending on climate",
+                "Loamy and sandy loam soils, rich in organic matter with good drainage and aeration are most suitable for cultivation of potato crop. The soil with pH range of 5.2-6.4 is considered to be ideal.The crop duration is short about 100-120 days in the West but a short spring crop can also be raised"
+            ]
+
+        }
+
+        
+
+        
+    ]
+}
